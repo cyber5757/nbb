@@ -10,7 +10,7 @@ i=0;
 while (i<=n)
     i=i+1;
     x=(1/m1).*y;
-    y-A*x;
+    y=A*x;
     m2=max(y)
     if abs(m2 - m1) < tol
         m2
@@ -18,4 +18,5 @@ while (i<=n)
     end
     m1 = m2;
 end
+
 x
